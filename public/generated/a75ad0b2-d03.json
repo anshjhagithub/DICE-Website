@@ -1,0 +1,98 @@
+{
+  "id": "a75ad0b2-d03",
+  "name": "Farooq",
+  "company": "Amazon",
+  "industry": "FMCG & Retail",
+  "createdAt": "2026-03-11T12:43:24.093Z",
+  "headline": "How Dice Will Transform Amazon's Spend Management",
+  "summary": "Based on our analysis of the FMCG & Retail sector, Amazon can achieve significant operational improvements by adopting Dice's unified spend platform. We recommend starting with Imprest Payments and Bill Payments for maximum immediate impact.",
+  "recommendedProducts": [
+    {
+      "name": "Imprest Payments",
+      "relevance": "HIGH",
+      "reason": "Critical for FMCG & Retail companies to automate imprest payments workflows.",
+      "impact": "Up to 60% reduction in manual processing time",
+      "icon": "🧾"
+    },
+    {
+      "name": "Bill Payments",
+      "relevance": "HIGH",
+      "reason": "Critical for FMCG & Retail companies to automate bill payments workflows.",
+      "impact": "Up to 70% reduction in manual processing time",
+      "icon": "🏭"
+    },
+    {
+      "name": "Expense",
+      "relevance": "MEDIUM",
+      "reason": "Critical for FMCG & Retail companies to automate expense workflows.",
+      "impact": "Up to 80% reduction in manual processing time",
+      "icon": "📄"
+    },
+    {
+      "name": "Procurement",
+      "relevance": "MEDIUM",
+      "reason": "Critical for FMCG & Retail companies to automate procurement workflows.",
+      "impact": "Up to 90% reduction in manual processing time",
+      "icon": "✈️"
+    }
+  ],
+  "impactMetrics": [
+    {
+      "metric": "Invoice Processing",
+      "before": "5-7 days",
+      "after": "Same day",
+      "improvement": "85% faster"
+    },
+    {
+      "metric": "Procurement Cycle",
+      "before": "45 days",
+      "after": "3-5 days",
+      "improvement": "90% faster"
+    },
+    {
+      "metric": "Expense Reimbursement",
+      "before": "15 days",
+      "after": "2 days",
+      "improvement": "87% faster"
+    },
+    {
+      "metric": "Audit Readiness",
+      "before": "45 days",
+      "after": "Real-time",
+      "improvement": "Always ready"
+    }
+  ],
+  "implementationPlan": [
+    {
+      "phase": "Phase 1: Quick Wins",
+      "weeks": "Weeks 1-4",
+      "description": "Deploy Imprest Payments and Bill Payments with core ERP integration",
+      "modules": [
+        "Imprest Payments",
+        "Bill Payments"
+      ]
+    },
+    {
+      "phase": "Phase 2: Scale",
+      "weeks": "Weeks 5-8",
+      "description": "Add Expense and configure advanced workflows",
+      "modules": [
+        "Expense"
+      ]
+    },
+    {
+      "phase": "Phase 3: Full Platform",
+      "weeks": "Weeks 9-12",
+      "description": "Complete rollout with Procurement and AI features",
+      "modules": [
+        "Procurement",
+        "PayableGPT"
+      ]
+    }
+  ],
+  "roiEstimate": {
+    "annualSavings": "₹1.5 Cr+",
+    "paybackPeriod": "4-5 months",
+    "efficiencyGain": "55% reduction in manual work"
+  }
+}

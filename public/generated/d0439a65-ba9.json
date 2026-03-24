@@ -1,0 +1,113 @@
+{
+  "id": "d0439a65-ba9",
+  "name": "Akshat Dashore",
+  "company": "Zaagle",
+  "industry": "Banking & Finance",
+  "createdAt": "2026-03-13T07:24:02.800Z",
+  "headline": "How Dice Will Transform Zaagle's Banking & Finance Spend Management",
+  "summary": "Zaagle can leverage Dice's AI-powered spend management solutions to streamline compliance-heavy processes, reduce fraud, and gain real-time visibility into spending across its banking operations. With Dice, Zaagle can expect to cut processing times by 70% and achieve 90% automation in high-volume transaction areas.",
+  "recommendedProducts": [
+    {
+      "name": "Expense Management",
+      "relevance": "HIGH",
+      "reason": "Zaagle's field staff and corporate offices generate high volumes of expense reports. Dice's AI OCR and multi-layer approvals will ensure compliance with banking regulations and reduce fraudulent claims.",
+      "impact": "Reduce expense processing from 3 days to 1 day with 95% accuracy in fraud detection",
+      "icon": "💳"
+    },
+    {
+      "name": "Accounts Payable",
+      "relevance": "HIGH",
+      "reason": "Zaagle processes 5,000+ invoices monthly. Dice's Scanner Room AI and PayableGPT will automate 90% of invoice processing, reducing manual errors and speeding up payments to vendors.",
+      "impact": "Achieve 90% automation in invoice processing, reducing errors by 60%",
+      "icon": "📄"
+    },
+    {
+      "name": "Procurement (P2P)",
+      "relevance": "MEDIUM",
+      "reason": "Zaagle can standardize procurement processes across branches with Dice's vendor portals and e-negotiation tools, ensuring compliance with banking procurement policies.",
+      "impact": "Reduce procurement cycle time by 40% and improve vendor compliance by 50%",
+      "icon": "🛒"
+    },
+    {
+      "name": "Travel Management",
+      "relevance": "HIGH",
+      "reason": "Zaagle's frequent business travel for client meetings and training can be optimized with Dice's policy-compliant bookings and corporate wallets, ensuring cost control and fraud prevention.",
+      "impact": "Reduce travel cost overruns by 30% and ensure 100% policy compliance",
+      "icon": "✈️"
+    },
+    {
+      "name": "Bill Payments",
+      "relevance": "MEDIUM",
+      "reason": "Zaagle can automate utility and subscription payments across its branches using Dice's BBPS integration, ensuring timely payments and reducing late fees.",
+      "impact": "Eliminate late fees with 100% on-time utility payments across branches",
+      "icon": "💡"
+    },
+    {
+      "name": "Imprest Payments",
+      "relevance": "HIGH",
+      "reason": "Zaagle's petty cash and advance payments can be centralized and tracked with Dice's virtual cards and advance ledgers, reducing cash handling risks.",
+      "impact": "Reduce petty cash fraud by 80% with centralized tracking and controls",
+      "icon": "💰"
+    }
+  ],
+  "impactMetrics": [
+    {
+      "metric": "Expense Processing Time",
+      "before": "3 days",
+      "after": "1 day",
+      "improvement": "67% faster"
+    },
+    {
+      "metric": "Invoice Processing Accuracy",
+      "before": "70%",
+      "after": "95%",
+      "improvement": "35% improvement"
+    },
+    {
+      "metric": "Procurement Cycle Time",
+      "before": "15 days",
+      "after": "9 days",
+      "improvement": "40% faster"
+    },
+    {
+      "metric": "Travel Cost Overruns",
+      "before": "40%",
+      "after": "10%",
+      "improvement": "75% reduction"
+    }
+  ],
+  "implementationPlan": [
+    {
+      "phase": "Phase 1: Quick Wins",
+      "weeks": "Weeks 1-4",
+      "description": "Focus on immediate automation of expense and invoice processing to demonstrate quick ROI.",
+      "modules": [
+        "Expense Management",
+        "Accounts Payable"
+      ]
+    },
+    {
+      "phase": "Phase 2: Process Standardization",
+      "weeks": "Weeks 5-12",
+      "description": "Standardize procurement and travel processes across branches to ensure compliance and cost control.",
+      "modules": [
+        "Procurement (P2P)",
+        "Travel Management"
+      ]
+    },
+    {
+      "phase": "Phase 3: Full Automation",
+      "weeks": "Weeks 13-20",
+      "description": "Automate bill payments and imprest payments to reduce manual work and fraud risks.",
+      "modules": [
+        "Bill Payments",
+        "Imprest Payments"
+      ]
+    }
+  ],
+  "roiEstimate": {
+    "annualSavings": "₹5 Cr+",
+    "paybackPeriod": "4-5 months",
+    "efficiencyGain": "70% reduction in manual work"
+  }
+}

@@ -1,0 +1,386 @@
+@import url('https://api.fontshare.com/v2/css?f[]=clash-display@700,600,500&f[]=satoshi@400,500,700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --font-clash: 'Clash Display', system-ui, sans-serif;
+  --font-satoshi: 'Satoshi', system-ui, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, monospace;
+  /* Premium light theme */
+  --dice-bg: #FAFAFC;
+  --dice-surface: #FFFFFF;
+  --dice-black: #0A0A0F;
+  --dice-deep: #12121A;
+  --dice-primary: #FF5C00;
+  --dice-primary-hover: #FF7A30;
+  --dice-secondary: #7B2FFF;
+  --dice-accent: #00C896;
+  --dice-gold: #E5A800;
+  --dice-border: rgba(10, 10, 15, 0.08);
+  --dice-text: #0A0A0F;
+  --dice-muted: #6B7280;
+  --dice-grid: rgba(10, 10, 15, 0.04);
+  --gradient-hero: linear-gradient(135deg, rgba(255,92,0,0.12) 0%, rgba(123,47,255,0.08) 50%, rgba(0,200,150,0.1) 100%);
+  --gradient-card: linear-gradient(145deg, rgba(255,255,255,0.9), rgba(250,250,252,0.95));
+  --gradient-cta: linear-gradient(135deg, #FF5C00 0%, #E55A00 100%);
+  --shadow-card: 0 4px 24px rgba(10, 10, 15, 0.06);
+  --shadow-hero: 0 24px 64px rgba(10, 10, 15, 0.08);
+  /* Ramp/Brex-style section backgrounds */
+  --section-light: #F5F5F7;
+  --section-warm: #FBF8F5;
+  --section-slate: #F8F9FC;
+  --section-white: #FFFFFF;
+  /* Vibrant / hard colours (Brex, Ramp) */
+  --vibrant-hero: linear-gradient(135deg, #0A0A0F 0%, #1a1a2e 40%, #16213e 100%);
+  --vibrant-accent-block: #FF5C00;
+  --vibrant-accent-soft: rgba(255, 92, 0, 0.12);
+  --vibrant-purple-soft: rgba(123, 47, 255, 0.1);
+  --vibrant-dark: #0A0A0F;
+  --vibrant-dark-card: #12121A;
+  /* Dark sections (home + expense) */
+  --section-dark: #0c0c10;
+  --section-dark-elevated: #16161d;
+}
+
+* {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--dice-bg);
+  color: var(--dice-text);
+  font-family: var(--font-satoshi), 'Satoshi', system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Light theme: animated “synced” gradient canvas */
+@keyframes diceLightGradientShift {
+  0% { transform: translate3d(-2%, -2%, 0) scale(1.03); filter: hue-rotate(0deg); }
+  50% { transform: translate3d(2%, 1%, 0) scale(1.06); filter: hue-rotate(12deg); }
+  100% { transform: translate3d(-2%, -2%, 0) scale(1.03); filter: hue-rotate(0deg); }
+}
+
+/* Light theme: animated "synced" gradient canvas */
+@keyframes diceLightGradientShift {
+  0% { transform: translate3d(-2%, -2%, 0) scale(1.03); filter: hue-rotate(0deg); }
+  50% { transform: translate3d(2%, 1%, 0) scale(1.06); filter: hue-rotate(12deg); }
+  100% { transform: translate3d(-2%, -2%, 0) scale(1.03); filter: hue-rotate(0deg); }
+}
+
+.dice-light-ambient {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 0;
+  overflow: hidden;
+}
+.dice-light-ambient::before {
+  content: "";
+  position: absolute;
+  inset: -20%;
+  background:
+    radial-gradient(ellipse 70% 55% at 18% 22%, rgba(255, 92, 0, 0.16) 0%, transparent 60%),
+    radial-gradient(ellipse 65% 55% at 78% 30%, rgba(123, 47, 255, 0.12) 0%, transparent 62%),
+    radial-gradient(ellipse 70% 60% at 55% 78%, rgba(0, 200, 150, 0.10) 0%, transparent 62%),
+    linear-gradient(180deg, rgba(250,250,252,0.94) 0%, rgba(245,245,247,0.92) 50%, rgba(255,255,255,0.92) 100%);
+  animation: diceLightGradientShift 18s ease-in-out infinite;
+}
+.dice-light-ambient::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image: linear-gradient(rgba(10,10,15,0.045) 1px, transparent 1px);
+  background-size: 72px 72px;
+  opacity: 0.35;
+}
+
+.font-display {
+  font-family: var(--font-clash), 'Clash Display', system-ui, sans-serif;
+}
+
+/* Glass card on light */
+.glass-card {
+  background: var(--dice-surface);
+  backdrop-filter: blur(12px);
+  border: 1px solid var(--dice-border);
+  box-shadow: var(--shadow-card);
+}
+
+/* Grid overlay for hero */
+.bg-grid {
+  background-image: linear-gradient(var(--dice-grid) 1px, transparent 1px);
+  background-size: 64px 64px;
+}
+
+/* Gridlines background pattern */
+.bg-grid-pattern {
+  background-image: 
+    linear-gradient(rgba(10, 10, 15, 0.04) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(10, 10, 15, 0.04) 1px, transparent 1px);
+  background-size: 72px 72px;
+  background-position: 0 0;
+  opacity: 0.6;
+}
+
+/* Floating dots animation */
+@keyframes floatDot {
+  0%, 100% { transform: translateY(0) translateX(0); }
+  25% { transform: translateY(-10px) translateX(5px); }
+  50% { transform: translateY(-5px) translateX(-5px); }
+  75% { transform: translateY(5px) translateX(10px); }
+}
+
+@keyframes floatDotSlow {
+  0%, 100% { transform: translateY(0) translateX(0); }
+  25% { transform: translateY(8px) translateX(-8px); }
+  50% { transform: translateY(-8px) translateX(8px); }
+  75% { transform: translateY(4px) translateX(-4px); }
+}
+
+@keyframes floatDotReverse {
+  0%, 100% { transform: translateY(0) translateX(0); }
+  25% { transform: translateY(12px) translateX(-6px); }
+  50% { transform: translateY(-6px) translateX(12px); }
+  75% { transform: translateY(8px) translateX(6px); }
+}
+
+.animate-float-dot {
+  animation: floatDot 8s ease-in-out infinite;
+}
+
+.animate-float-dot-slow {
+  animation: floatDotSlow 12s ease-in-out infinite;
+}
+
+.animate-float-dot-reverse {
+  animation: floatDotReverse 10s ease-in-out infinite;
+}
+
+@keyframes marquee {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+.animate-marquee {
+  animation: marquee 40s linear infinite;
+}
+
+/* Scroll-reveal animations (run when .animate-in-view is added) */
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(24px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+@keyframes scaleIn {
+  from { opacity: 0; transform: scale(0.96); }
+  to { opacity: 1; transform: scale(1); }
+}
+@keyframes fadeLeft {
+  from { opacity: 0; transform: translateX(-20px); }
+  to { opacity: 1; transform: translateX(0); }
+}
+@keyframes fadeRight {
+  from { opacity: 0; transform: translateX(20px); }
+  to { opacity: 1; transform: translateX(0); }
+}
+
+.animate-initial { opacity: 0; }
+.animate-fade-up { animation: fadeUp 0.7s cubic-bezier(0.22, 1, 0.36, 1) forwards; }
+.animate-fade-in { animation: fadeIn 0.6s ease forwards; }
+.animate-scale-in { animation: scaleIn 0.5s cubic-bezier(0.22, 1, 0.36, 1) forwards; }
+.animate-fade-left { animation: fadeLeft 0.6s ease forwards; }
+.animate-fade-right { animation: fadeRight 0.6s ease forwards; }
+
+.animate-in-view.animate-fade-up { animation: fadeUp 0.7s cubic-bezier(0.22, 1, 0.36, 1) forwards; }
+.animate-in-view.animate-fade-in { animation: fadeIn 0.6s ease forwards; }
+.animate-in-view.animate-scale-in { animation: scaleIn 0.5s cubic-bezier(0.22, 1, 0.36, 1) forwards; }
+.animate-in-view.animate-fade-left { animation: fadeLeft 0.6s ease forwards; }
+.animate-in-view.animate-fade-right { animation: fadeRight 0.6s ease forwards; }
+
+/* Stagger children (animation runs only when .in-view is set) */
+.stagger-children > * { opacity: 0; }
+.stagger-children.in-view > * { animation: fadeUp 0.6s cubic-bezier(0.22, 1, 0.36, 1) forwards; }
+.stagger-children.in-view > *:nth-child(1) { animation-delay: 0ms; }
+.stagger-children.in-view > *:nth-child(2) { animation-delay: 80ms; }
+.stagger-children.in-view > *:nth-child(3) { animation-delay: 160ms; }
+.stagger-children.in-view > *:nth-child(4) { animation-delay: 240ms; }
+.stagger-children.in-view > *:nth-child(5) { animation-delay: 320ms; }
+.stagger-children.in-view > *:nth-child(6) { animation-delay: 400ms; }
+.stagger-children.in-view > *:nth-child(7) { animation-delay: 480ms; }
+.stagger-children.in-view > *:nth-child(8) { animation-delay: 560ms; }
+.stagger-children.in-view > *:nth-child(9) { animation-delay: 640ms; }
+.stagger-children.in-view > *:nth-child(10) { animation-delay: 720ms; }
+.stagger-children.in-view > *:nth-child(n+11) { animation-delay: 800ms; }
+
+/* Hero gradient drift - optimized for performance */
+@keyframes gradientDrift {
+  0%, 100% { opacity: 0.4; transform: scale(1) translate(0, 0); }
+  50% { opacity: 0.6; transform: scale(1.05) translate(2%, -2%); }
+}
+.animate-gradient-drift {
+  animation: gradientDrift 12s ease-in-out infinite;
+  will-change: transform, opacity;
+  transform: translateZ(0);
+}
+
+/* Card hover lift + scale (enterprise) */
+.hover-lift {
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+.hover-lift:hover {
+  transform: translateY(-6px) scale(1.01);
+  box-shadow: 0 20px 48px rgba(10, 10, 15, 0.12);
+}
+
+/* Button primary - vibrant hover */
+.btn-primary {
+  transition: transform 0.2s ease, box-shadow 0.2s ease, background-color 0.2s ease;
+}
+.btn-primary:hover {
+  transform: translateY(-2px) scale(1.02);
+  box-shadow: 0 12px 32px rgba(255, 92, 0, 0.45);
+}
+
+/* Secondary button / outline with fill on hover */
+.btn-secondary {
+  transition: all 0.25s ease;
+}
+.btn-secondary:hover {
+  transform: translateY(-1px);
+  background: var(--dice-primary);
+  color: white;
+  border-color: var(--dice-primary);
+  box-shadow: 0 8px 24px rgba(255, 92, 0, 0.3);
+}
+
+/* Nav link underline on hover (Ramp/Brex) */
+.nav-link-hover {
+  position: relative;
+}
+.nav-link-hover::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  bottom: 0;
+  width: 0;
+  height: 2px;
+  background: var(--dice-primary);
+  transition: width 0.2s ease, left 0.2s ease;
+}
+.nav-link-hover:hover::after {
+  width: 100%;
+  left: 0;
+}
+
+/* Soft moving gradient background (expense page) */
+@keyframes softGradientShift {
+  0%, 100% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+}
+.bg-soft-moving {
+  background: linear-gradient(
+    135deg,
+    rgba(255, 92, 0, 0.04) 0%,
+    rgba(250, 250, 252, 1) 20%,
+    rgba(123, 47, 255, 0.05) 40%,
+    rgba(250, 250, 252, 1) 60%,
+    rgba(0, 200, 150, 0.05) 80%,
+    rgba(255, 92, 0, 0.04) 100%
+  );
+  background-size: 200% 200%;
+  animation: softGradientShift 18s ease infinite;
+}
+
+/* Subtle float for blobs */
+@keyframes floatBlob {
+  0%, 100% { transform: translate(0, 0) scale(1); }
+  33% { transform: translate(2%, -3%) scale(1.02); }
+  66% { transform: translate(-1%, 2%) scale(0.98); }
+}
+.animate-float-blob {
+  animation: floatBlob 15s ease-in-out infinite;
+}
+
+/* Pop-in for badges / labels */
+@keyframes popIn {
+  0% { opacity: 0; transform: scale(0.8) translateY(8px); }
+  70% { transform: scale(1.02) translateY(-2px); }
+  100% { opacity: 1; transform: scale(1) translateY(0); }
+}
+.animate-pop-in {
+  animation: popIn 0.5s cubic-bezier(0.34, 1.56, 0.64, 1) forwards;
+}
+
+/* Shine / highlight sweep (optional) */
+@keyframes shine {
+  0% { left: -100%; }
+  100% { left: 100%; }
+}
+
+/* Gradient text */
+.text-gradient-primary {
+  background: linear-gradient(135deg, var(--dice-primary) 0%, var(--dice-secondary) 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* Form inputs – focus transition (Ramp/Brex-style) */
+.input-ring:focus {
+  box-shadow: 0 0 0 3px rgba(255, 92, 0, 0.2);
+}
+
+/* ---------- Expense page: moving pictures & premium ---------- */
+@keyframes expenseStripLeft {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+@keyframes expenseStripRight {
+  0% { transform: translateX(-50%); }
+  100% { transform: translateX(0); }
+}
+.expense-strip-left {
+  animation: expenseStripLeft 45s linear infinite;
+}
+.expense-strip-right {
+  animation: expenseStripRight 55s linear infinite;
+}
+
+@keyframes expenseMorphGradient {
+  0%, 100% { background-position: 0% 50%, 100% 50%, 50% 0%; }
+  33% { background-position: 100% 50%, 0% 50%, 50% 100%; }
+  66% { background-position: 50% 0%, 50% 100%, 0% 50%; }
+}
+.expense-morph-bg {
+  background-size: 120% 120%, 100% 100%, 80% 80%;
+  animation: expenseMorphGradient 20s ease infinite;
+}
+
+@keyframes expenseKenBurns {
+  0% { transform: scale(1) translate(0, 0); }
+  100% { transform: scale(1.08) translate(-2%, -2%); }
+}
+.expense-ken-burns {
+  animation: expenseKenBurns 25s ease-in-out infinite alternate;
+}
+
+@keyframes expenseFloatScreen {
+  0%, 100% { transform: translate(0, 0) rotate(-1deg); }
+  50% { transform: translate(8px, -12px) rotate(1deg); }
+}
+.expense-float-screen {
+  animation: expenseFloatScreen 8s ease-in-out infinite;
+}
+.expense-float-screen-2 { animation-delay: -2s; }
+.expense-float-screen-3 { animation-delay: -4s; }
+.expense-float-screen-4 { animation-delay: -6s; }

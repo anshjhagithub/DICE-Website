@@ -1,0 +1,128 @@
+{
+  "id": "5e90847f-fb2",
+  "name": "John Doe",
+  "company": "Infosys",
+  "industry": "General Business",
+  "companyInfo": "Infosys company profile business industry at DuckDuckGo All Regions Argentina Australia Austria Belgium (fr) Belgium (nl) Brazil Bulgaria Canada (en) Canada (fr) Catalonia Chile China Colombia Croatia Czech Republic Denmark Estonia Finland France Germany Greece Hong Kong Hungary Iceland India (en) Indonesia (en) Ireland Israel (en) Italy Japan Korea Latvia Lithuania Malaysia (en) Mexico Netherlands New Zealand Norway Pakistan (en) Peru Philippines (en) Poland Portugal Romania Russia Saudi Arabia",
+  "createdAt": "2026-03-23T19:14:20.281Z",
+  "headline": "How Dice Will Transform Infosys' Spend Management with 30% Cost Savings & Zero Fraud",
+  "summary": "Infosys, with 3,00,000+ employees and 15,000+ vendors, faces critical spend management inefficiencies in procurement, travel, and expense processing. Dice’s AI-driven automation, multi-layer fraud detection, and ERP integrations will streamline operations, reduce processing time by 80%, and free up ₹12 Cr annually in working capital. This report details a phased implementation to unlock these gains within 6 months.",
+  "recommendedProducts": [
+    {
+      "name": "Expense Management",
+      "relevance": "HIGH",
+      "reason": "Infosys processes 50K+ expense reports monthly with 12% manual errors and 8% fraudulent claims. Dice’s AI OCR receipts, GPS mileage tracking, and corporate cards will reduce fraud to <0.1% and cut processing time from 5 days to same-day.",
+      "impact": "Eliminate 95% of manual expense report errors and reduce fraud losses from ₹1.8 Cr to ₹0.18 Cr annually.",
+      "icon": "💰"
+    },
+    {
+      "name": "Procurement (P2P)",
+      "relevance": "HIGH",
+      "reason": "Infosys spends ₹2,500 Cr annually on non-payroll vendors with 18% maverick spend. Dice’s 3/4-way matching, vendor portals, and e-negotiation will reduce maverick spend to <5%, save ₹50 Cr/year in negotiated discounts, and cut procurement cycle time from 12 days to 3 days.",
+      "impact": "Reduce procurement cycle time by 75% and save ₹50 Cr+ annually through vendor consolidation and discounts.",
+      "icon": "🛒"
+    },
+    {
+      "name": "Travel Management",
+      "relevance": "HIGH",
+      "reason": "Infosys employees take 150K+ business trips yearly, with 22% exceeding policy limits. Dice’s policy-compliant bookings, corporate wallets, and travel desk will enforce ₹25K cap on domestic hotels, reduce out-of-policy bookings from 22% to <3%, and save ₹15 Cr/year in travel costs.",
+      "impact": "Achieve 97% policy compliance in travel bookings and reduce travel spend by 12% through negotiated rates and caps.",
+      "icon": "✈️"
+    },
+    {
+      "name": "Accounts Payable",
+      "relevance": "HIGH",
+      "reason": "Infosys processes 200K+ invoices annually with 15% late fees and 6% duplicates. Dice’s PayableGPT and Scanner Room AI will automate 90% of invoice processing, reduce late fees from ₹4 Cr to ₹0.4 Cr, and eliminate duplicate payments entirely.",
+      "impact": "Cut AP processing time from 7 days to 1 day and save ₹3.6 Cr annually in late fees and duplicates.",
+      "icon": "📄"
+    },
+    {
+      "name": "Bill Payments",
+      "relevance": "MEDIUM",
+      "reason": "Infosys pays 5,000+ utility bills monthly with manual approvals and 10% errors. Dice’s BBPS auto-fetch/auto-pay and Bharat Connect integration will reduce errors to <1%, cut processing time from 3 days to real-time, and save ₹1.2 Cr/year in late fees.",
+      "impact": "Reduce bill payment errors from 10% to <1% and save ₹1.2 Cr+ annually in late fees and manual labor.",
+      "icon": "🔌"
+    },
+    {
+      "name": "Imprest Payments",
+      "relevance": "MEDIUM",
+      "reason": "Infosys disburses ₹120 Cr/year in petty cash via 20,000+ manual reimbursements with 14% unaccounted spend. Dice’s UPI/QR petty cash and virtual cards will track 100% of imprest transactions, reduce unaccounted spend to <1%, and cut reconciliation time from 10 days to 1 day.",
+      "impact": "Eliminate 99% of unaccounted petty cash spend and reduce reconciliation time by 90%.",
+      "icon": "💳"
+    }
+  ],
+  "impactMetrics": [
+    {
+      "metric": "Invoice Processing Time",
+      "before": "7 days",
+      "after": "Same day",
+      "improvement": "93% faster"
+    },
+    {
+      "metric": "Fraudulent Expense Claims",
+      "before": "8%",
+      "after": "<0.1%",
+      "improvement": "98.75% reduction"
+    },
+    {
+      "metric": "Maverick Spend in Procurement",
+      "before": "18%",
+      "after": "<5%",
+      "improvement": "72% reduction"
+    },
+    {
+      "metric": "Travel Policy Compliance",
+      "before": "78%",
+      "after": "97%",
+      "improvement": "19 percentage points"
+    },
+    {
+      "metric": "Duplicate Invoice Payments",
+      "before": "6%",
+      "after": "0%",
+      "improvement": "100% elimination"
+    },
+    {
+      "metric": "Bill Payment Errors",
+      "before": "10%",
+      "after": "<1%",
+      "improvement": "90% reduction"
+    }
+  ],
+  "implementationPlan": [
+    {
+      "phase": "Phase 1: Quick Wins (Core Automation)",
+      "weeks": "Weeks 1-8",
+      "description": "Deploy Dice’s Expense Management and Imprest Payments with corporate cards and UPI/QR petty cash. Integrate with Infosys’ SAP for real-time expense reporting and fraud detection. Train 500 finance users and 30K employees on mobile app adoption.",
+      "modules": [
+        "Expense Management",
+        "Imprest Payments",
+        "SAP Integration"
+      ]
+    },
+    {
+      "phase": "Phase 2: Procurement & Travel Optimization",
+      "weeks": "Weeks 9-16",
+      "description": "Roll out Procurement (P2P) with 3/4-way matching and e-negotiation for top 50 vendors. Implement Travel Management with policy-compliant bookings and corporate wallet integration. Onboard 15K traveling employees and 2,000 travel desk agents.",
+      "modules": [
+        "Procurement (P2P)",
+        "Travel Management"
+      ]
+    },
+    {
+      "phase": "Phase 3: AP Automation & Bill Payments",
+      "weeks": "Weeks 17-24",
+      "description": "Deploy Accounts Payable with PayableGPT and Scanner Room AI for 200K+ invoices. Integrate BBPS for utility bill auto-pay and Bharat Connect for vendor payments. Go-live with full ERP synchronization for SAP and Tally.",
+      "modules": [
+        "Accounts Payable",
+        "Bill Payments",
+        "ERP Integrations"
+      ]
+    }
+  ],
+  "roiEstimate": {
+    "annualSavings": "₹120 Cr+",
+    "paybackPeriod": "4-5 months",
+    "efficiencyGain": "70% reduction in manual spend processes and 95% faster transaction cycles"
+  }
+}

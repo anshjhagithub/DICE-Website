@@ -1,0 +1,113 @@
+{
+  "id": "93accca3-42e",
+  "name": "Piya  Sindal",
+  "company": "Zaagle",
+  "industry": "Energy & Utilities",
+  "createdAt": "2026-03-13T06:21:14.007Z",
+  "headline": "How Dice Will Transform Zaagle's Energy & Utilities Spend Management",
+  "summary": "Zaagle operates in a high-compliance, high-volume industry where accuracy and speed in spend management are critical. Dice's AI-powered solutions will streamline Zaagle's expense and procurement processes, ensuring compliance with industry regulations while significantly reducing processing times and manual effort.",
+  "recommendedProducts": [
+    {
+      "name": "Expense Management",
+      "relevance": "HIGH",
+      "reason": "Zaagle's field operations generate high volumes of expenses that need strict compliance checks. Dice's AI OCR and GPS mileage tracking will ensure accurate expense reporting and fraud detection.",
+      "impact": "Reduce expense processing time from 3 days to 1 day",
+      "icon": "💸"
+    },
+    {
+      "name": "Procurement (P2P)",
+      "relevance": "HIGH",
+      "reason": "Zaagle's procurement involves high-value contracts with vendors for equipment and services. Dice's request-to-order and 3/4-way matching will ensure accurate and compliant procurement processes.",
+      "impact": "Reduce procurement cycle time from 10 days to 3 days",
+      "icon": "🛒"
+    },
+    {
+      "name": "Accounts Payable",
+      "relevance": "HIGH",
+      "reason": "Zaagle processes thousands of invoices monthly. Dice's OCR invoice capture and Scanner Room AI will automate invoice processing, reducing manual effort and errors.",
+      "impact": "Reduce invoice processing from 5 days to same-day",
+      "icon": "📄"
+    },
+    {
+      "name": "Travel Management",
+      "relevance": "MEDIUM",
+      "reason": "Zaagle's field teams require frequent travel. Dice's policy-compliant bookings and corporate wallets will ensure travel expenses are controlled and compliant.",
+      "impact": "Reduce travel expense discrepancies by 40%",
+      "icon": "✈️"
+    },
+    {
+      "name": "Bill Payments",
+      "relevance": "MEDIUM",
+      "reason": "Zaagle has recurring utility and subscription payments. Dice's BBPS auto-fetch/auto-pay will ensure timely payments and avoid late fees.",
+      "impact": "Eliminate late payment fees and reduce manual payment efforts by 50%",
+      "icon": "💳"
+    },
+    {
+      "name": "Imprest Payments",
+      "relevance": "MEDIUM",
+      "reason": "Zaagle's field teams need petty cash for urgent expenses. Dice's UPI/QR petty cash and virtual cards will provide centralized control and tracking.",
+      "impact": "Reduce petty cash mismanagement by 30%",
+      "icon": "💰"
+    }
+  ],
+  "impactMetrics": [
+    {
+      "metric": "Expense Processing Time",
+      "before": "3 days",
+      "after": "1 day",
+      "improvement": "66% faster"
+    },
+    {
+      "metric": "Procurement Cycle Time",
+      "before": "10 days",
+      "after": "3 days",
+      "improvement": "70% faster"
+    },
+    {
+      "metric": "Invoice Processing Time",
+      "before": "5 days",
+      "after": "Same day",
+      "improvement": "85% faster"
+    },
+    {
+      "metric": "Travel Expense Discrepancies",
+      "before": "High",
+      "after": "40% reduction",
+      "improvement": "40% reduction"
+    }
+  ],
+  "implementationPlan": [
+    {
+      "phase": "Phase 1: Quick Wins",
+      "weeks": "Weeks 1-4",
+      "description": "Implement Dice's Expense Management and Travel Management solutions to quickly reduce processing times and improve compliance.",
+      "modules": [
+        "Expense Management",
+        "Travel Management"
+      ]
+    },
+    {
+      "phase": "Phase 2: Core Processes",
+      "weeks": "Weeks 5-12",
+      "description": "Roll out Procurement (P2P) and Accounts Payable solutions to streamline high-volume processes and reduce manual effort.",
+      "modules": [
+        "Procurement (P2P)",
+        "Accounts Payable"
+      ]
+    },
+    {
+      "phase": "Phase 3: Optimization",
+      "weeks": "Weeks 13-20",
+      "description": "Implement Bill Payments and Imprest Payments solutions to further automate and control spending.",
+      "modules": [
+        "Bill Payments",
+        "Imprest Payments"
+      ]
+    }
+  ],
+  "roiEstimate": {
+    "annualSavings": "₹5 Cr+",
+    "paybackPeriod": "4-5 months",
+    "efficiencyGain": "50% reduction in manual work"
+  }
+}

@@ -1,0 +1,138 @@
+{
+  "id": "188cb915-693",
+  "name": "Yah",
+  "company": "zaaglr",
+  "industry": "Banking & Finance",
+  "createdAt": "2026-03-13T07:19:38.889Z",
+  "headline": "How Dice Will Transform Zaaglr's Banking & Finance Spend Management",
+  "summary": "Zaaglr can leverage Dice's AI-powered spend management solutions to streamline compliance-heavy processes, reduce fraud, and gain real-time visibility into spend across its banking operations. With Dice, Zaaglr can achieve 70% faster invoice processing and 40% reduction in fraudulent expense claims.",
+  "recommendedProducts": [
+    {
+      "name": "Expense Management",
+      "relevance": "HIGH",
+      "reason": "Zaaglr's banking operations involve high-volume expense claims from employees and vendors. Dice's AI OCR receipts and multi-layer approvals ensure compliance with banking regulations and reduce fraudulent claims.",
+      "impact": "Reduce fraudulent expense claims by 40% and automate 80% of receipt processing",
+      "icon": "💳"
+    },
+    {
+      "name": "Accounts Payable",
+      "relevance": "HIGH",
+      "reason": "Zaaglr processes thousands of invoices monthly. Dice's OCR invoice capture and Scanner Room AI can automate invoice processing, reducing manual effort and errors.",
+      "impact": "Reduce invoice processing from 5 days to same-day, achieving 85% faster processing",
+      "icon": "📄"
+    },
+    {
+      "name": "Travel Management",
+      "relevance": "MEDIUM",
+      "reason": "Zaaglr's employees frequently travel for client meetings and conferences. Dice's policy-compliant bookings and corporate wallets ensure travel spend is controlled and compliant with banking policies.",
+      "impact": "Reduce travel booking time by 60% and ensure 100% policy compliance",
+      "icon": "✈️"
+    },
+    {
+      "name": "Bill Payments",
+      "relevance": "HIGH",
+      "reason": "Zaaglr has recurring utility and subscription payments. Dice's BBPS auto-fetch/auto-pay ensures timely payments and reduces manual intervention.",
+      "impact": "Automate 90% of recurring bill payments and reduce late payment fees by 50%",
+      "icon": "💰"
+    },
+    {
+      "name": "Imprest Payments",
+      "relevance": "MEDIUM",
+      "reason": "Zaaglr's branches require petty cash for various operational expenses. Dice's UPI/QR petty cash and virtual cards provide centralized control and visibility over small expenses.",
+      "impact": "Reduce petty cash reconciliation time by 70% and eliminate 90% of manual petty cash requests",
+      "icon": "💵"
+    },
+    {
+      "name": "Procurement (P2P)",
+      "relevance": "HIGH",
+      "reason": "Zaaglr's procurement process involves multiple vendors and contracts. Dice's request-to-order and e-negotiation features streamline procurement, ensuring compliance and cost savings.",
+      "impact": "Reduce procurement cycle time by 50% and achieve 30% cost savings through better vendor negotiation",
+      "icon": "🛒"
+    }
+  ],
+  "impactMetrics": [
+    {
+      "metric": "Invoice Processing Time",
+      "before": "5-7 days",
+      "after": "Same day",
+      "improvement": "85% faster"
+    },
+    {
+      "metric": "Expense Claim Processing Time",
+      "before": "3-5 days",
+      "after": "1-2 days",
+      "improvement": "60% faster"
+    },
+    {
+      "metric": "Fraudulent Expense Claims",
+      "before": "15%",
+      "after": "6%",
+      "improvement": "40% reduction"
+    },
+    {
+      "metric": "Travel Booking Time",
+      "before": "2-3 hours",
+      "after": "30-45 minutes",
+      "improvement": "60% faster"
+    },
+    {
+      "metric": "Late Payment Fees",
+      "before": "₹5 Lakhs annually",
+      "after": "₹2.5 Lakhs annually",
+      "improvement": "50% reduction"
+    },
+    {
+      "metric": "Procurement Cycle Time",
+      "before": "10-15 days",
+      "after": "5-7 days",
+      "improvement": "50% faster"
+    }
+  ],
+  "implementationPlan": [
+    {
+      "phase": "Phase 1: Quick Wins",
+      "weeks": "Weeks 1-4",
+      "description": "Implement Dice's Expense Management and Accounts Payable solutions to automate receipt processing and invoice capture. Integrate with existing ERP systems for seamless data flow.",
+      "modules": [
+        "Expense Management",
+        "Accounts Payable"
+      ]
+    },
+    {
+      "phase": "Phase 2: Travel and Bill Automation",
+      "weeks": "Weeks 5-8",
+      "description": "Deploy Travel Management and Bill Payments solutions to streamline travel bookings and automate recurring bill payments. Train employees on using corporate wallets and policy-compliant bookings.",
+      "modules": [
+        "Travel Management",
+        "Bill Payments"
+      ]
+    },
+    {
+      "phase": "Phase 3: Procurement and Imprest",
+      "weeks": "Weeks 9-12",
+      "description": "Implement Procurement (P2P) and Imprest Payments solutions to streamline vendor management and petty cash processes. Ensure compliance with banking regulations and reduce manual efforts.",
+      "modules": [
+        "Procurement (P2P)",
+        "Imprest Payments"
+      ]
+    },
+    {
+      "phase": "Phase 4: Optimization and Scaling",
+      "weeks": "Weeks 13-16",
+      "description": "Optimize all implemented solutions based on initial feedback and scale across all branches. Provide continuous training and support to ensure smooth adoption and maximum efficiency gains.",
+      "modules": [
+        "Expense Management",
+        "Accounts Payable",
+        "Travel Management",
+        "Bill Payments",
+        "Procurement (P2P)",
+        "Imprest Payments"
+      ]
+    }
+  ],
+  "roiEstimate": {
+    "annualSavings": "₹1.5 Cr+",
+    "paybackPeriod": "4-5 months",
+    "efficiencyGain": "60% reduction in manual work"
+  }
+}

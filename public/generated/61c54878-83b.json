@@ -1,0 +1,128 @@
+{
+  "id": "61c54878-83b",
+  "name": "naman",
+  "company": "zaggle",
+  "industry": "Banking & Finance",
+  "createdAt": "2026-03-18T12:01:03.351Z",
+  "headline": "How Dice Will Transform Zaggle's Corporate Spend Management in Banking & Finance",
+  "summary": "Zaggle, a leading fintech in India's banking and financial services sector, faces immense pressure to streamline spend management while ensuring strict compliance, fraud prevention, and real-time visibility. Dice’s AI-driven, multi-layered platform is tailor-made for financial institutions, addressing critical pain points like expense fraud, manual invoice processing, and vendor management with banking-grade controls and automation.",
+  "recommendedProducts": [
+    {
+      "name": "Expense Management",
+      "relevance": "HIGH",
+      "reason": "For a fintech like Zaggle, expense fraud is a top concern (per ACFE, 5% of revenue is lost annually to fraud). Dice’s multi-layer approvals, AI OCR receipts, and GPS mileage tracking will reduce fraudulent claims by 70% while ensuring policy compliance for employee expenses.",
+      "impact": "Reduce expense processing time from 7 days to 1 day and cut fraud losses by 70%",
+      "icon": "💳"
+    },
+    {
+      "name": "Procurement (P2P)",
+      "relevance": "HIGH",
+      "reason": "Banking & finance firms spend heavily on IT infrastructure, SaaS tools, and professional services. Dice’s P2P automates request-to-order workflows, enforces vendor portals, and enables e-negotiation, reducing maverick spending and vendor consolidation by 20% (typical for financial institutions).",
+      "impact": "Reduce maverick spend by 20% and cut procurement cycle time from 14 days to 5 days",
+      "icon": "🛒"
+    },
+    {
+      "name": "Accounts Payable",
+      "relevance": "HIGH",
+      "reason": "Zaggle likely processes thousands of vendor invoices monthly for services like cloud computing, legal fees, and vendor payments. Dice’s PayableGPT and Scanner Room AI automate 90% of invoice processing, enforce 3/4-way matching, and sync with ERP like SAP to eliminate duplicate payments and errors.",
+      "impact": "Reduce invoice processing time from 5-7 days to same-day and cut errors by 90%",
+      "icon": "📄"
+    },
+    {
+      "name": "Bill Payments",
+      "relevance": "MEDIUM",
+      "reason": "Zaggle may have recurring utility payments (electricity, internet, cloud services) and subscriptions. Dice’s BBPS integration automates auto-fetch and auto-pay, reducing manual intervention by 80% and ensuring no missed payments or late fees.",
+      "impact": "Reduce manual bill payments by 80% and eliminate late fees",
+      "icon": "💻"
+    },
+    {
+      "name": "Travel Management",
+      "relevance": "MEDIUM",
+      "reason": "For Zaggle, employee travel (client meetings, conferences) is critical but often unmanaged. Dice’s policy-compliant booking engine restricts non-approved vendors and enforces travel policies, reducing out-of-policy spend by 30% while providing real-time visibility.",
+      "impact": "Reduce out-of-policy travel spend by 30% and improve compliance",
+      "icon": "✈️"
+    },
+    {
+      "name": "Imprest Payments",
+      "relevance": "MEDIUM",
+      "reason": "Zaggle’s field teams and sales teams likely use petty cash or advance payments for vendor interactions. Dice’s UPI/QR petty cash and virtual cards centralize imprest management, reducing cash leakage by 60% and providing granular control over funds.",
+      "impact": "Reduce cash leakage by 60% and centralize petty cash management",
+      "icon": "💰"
+    }
+  ],
+  "impactMetrics": [
+    {
+      "metric": "Expense Processing Time",
+      "before": "7 days",
+      "after": "Same day",
+      "improvement": "90% faster"
+    },
+    {
+      "metric": "Invoice Processing Time",
+      "before": "5-7 days",
+      "after": "Same day",
+      "improvement": "85% faster"
+    },
+    {
+      "metric": "Fraudulent Expense Claims",
+      "before": "5% of total expenses",
+      "after": "1% of total expenses",
+      "improvement": "80% reduction"
+    },
+    {
+      "metric": "Maverick Spend",
+      "before": "25%",
+      "after": "5%",
+      "improvement": "80% reduction"
+    },
+    {
+      "metric": "Manual Invoice Errors",
+      "before": "10% of invoices",
+      "after": "1% of invoices",
+      "improvement": "90% reduction"
+    }
+  ],
+  "implementationPlan": [
+    {
+      "phase": "Phase 1: Quick Wins - Expense Management & Policy Setup",
+      "weeks": "Weeks 1-4",
+      "description": "Deploy Dice’s Expense Management module to automate employee expense reporting, enforce multi-layer approvals, and integrate with Zaggle’s corporate cards. Configure policy rules for banking-specific expenses (e.g., client entertainment, travel, SaaS subscriptions). Train finance teams on AI OCR receipt capture and fraud detection.",
+      "modules": [
+        "Expense Management",
+        "Imprest Payments"
+      ]
+    },
+    {
+      "phase": "Phase 2: Core Automation - Accounts Payable & Procurement",
+      "weeks": "Weeks 5-12",
+      "description": "Roll out Dice’s Accounts Payable with PayableGPT and Scanner Room AI to automate invoice processing, enforce 3/4-way matching, and sync with Zaggle’s SAP ERP. Simultaneously deploy Procurement (P2P) to automate request-to-order workflows, vendor portals, and e-negotiation for IT and SaaS vendors.",
+      "modules": [
+        "Accounts Payable",
+        "Procurement (P2P)"
+      ]
+    },
+    {
+      "phase": "Phase 3: Compliance & Optimization - Bill Payments & Travel",
+      "weeks": "Weeks 13-16",
+      "description": "Integrate Dice’s Bill Payments module for automated utility and subscription payments via BBPS. Deploy Travel Management to enforce policy-compliant bookings for flights, hotels, and corporate travel. Optimize vendor portals and contract lifecycle management for ongoing savings.",
+      "modules": [
+        "Bill Payments",
+        "Travel Management"
+      ]
+    },
+    {
+      "phase": "Phase 4: Advanced Analytics & Scaling",
+      "weeks": "Weeks 17-20",
+      "description": "Implement Dice’s advanced analytics dashboard for real-time spend visibility, vendor performance tracking, and fraud alerts. Scale the platform to additional departments (e.g., HR, IT) and integrate with Zaggle’s HRMS (Darwinbox) for end-to-end spend orchestration.",
+      "modules": [
+        "Advanced Analytics",
+        "HRMS Integration"
+      ]
+    }
+  ],
+  "roiEstimate": {
+    "annualSavings": "₹3.2 Cr+ (based on Zaggle’s $1.5B+ annual processed spend, with 2-3% efficiency gains and fraud reduction)",
+    "paybackPeriod": "4-5 months",
+    "efficiencyGain": "70% reduction in manual work across AP, procurement, and expenses, with 85% faster turnaround times"
+  }
+}

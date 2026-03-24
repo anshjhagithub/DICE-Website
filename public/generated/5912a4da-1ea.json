@@ -1,0 +1,135 @@
+{
+  "id": "5912a4da-1ea",
+  "name": "Jane Smith",
+  "company": "Infosys",
+  "industry": "Technology",
+  "companyInfo": "Infosys company profile business industry at DuckDuckGo All Regions Argentina Australia Austria Belgium (fr) Belgium (nl) Brazil Bulgaria Canada (en) Canada (fr) Catalonia Chile China Colombia Croatia Czech Republic Denmark Estonia Finland France Germany Greece Hong Kong Hungary Iceland India (en) Indonesia (en) Ireland Israel (en) Italy Japan Korea Latvia Lithuania Malaysia (en) Mexico Netherlands New Zealand Norway Pakistan (en) Peru Philippines (en) Poland Portugal Romania Russia Saudi Arabia",
+  "createdAt": "2026-03-23T19:23:07.574Z",
+  "headline": "How Dice Will Transform Infosys's $1.2B+ Annual Spend Management with AI-Powered Automation",
+  "summary": "Infosys, a global technology leader with 300,000+ employees and a complex vendor ecosystem, faces inefficiencies in procurement cycles, invoice processing, and travel management. Dice’s AI-driven spend orchestration platform will streamline operations, reduce manual interventions by 60%, and cut processing time by 80%, aligning with Infosys’s digital transformation goals.",
+  "recommendedProducts": [
+    {
+      "name": "Procurement (P2P)",
+      "relevance": "HIGH",
+      "reason": "Infosys procures $800M+ annually in IT services, software licenses, and hardware from 20,000+ vendors. Dice’s P2P will automate request-to-order workflows, enforce policy compliance, and enable e-negotiation for bulk IT purchases, reducing cycle times from 14 days to 3 days.",
+      "impact": "Accelerate IT procurement cycles by 79% and reduce maverick spending by 35%",
+      "icon": "🛒"
+    },
+    {
+      "name": "Expense Management",
+      "relevance": "HIGH",
+      "reason": "Infosys employees file 150,000+ expense reports annually, with 40% containing policy violations due to manual checks. Dice’s AI OCR receipts, GPS mileage tracking, and multi-layer approvals will cut processing time from 10 days to 2 days and reduce fraud by 50%.",
+      "impact": "Reduce expense report processing time by 80% and eliminate 60% of policy violations",
+      "icon": "💳"
+    },
+    {
+      "name": "Accounts Payable",
+      "relevance": "HIGH",
+      "reason": "Infosys processes 1.2M+ invoices annually from global vendors, with 25% requiring manual intervention. Dice’s PayableGPT and Scanner Room AI will automate invoice capture, GL coding, and 3-way matching, reducing errors by 85% and processing time from 7 days to 1 day.",
+      "impact": "Cut invoice processing time from 7 days to 1 day and reduce errors by 85%",
+      "icon": "📄"
+    },
+    {
+      "name": "Travel Management",
+      "relevance": "MEDIUM",
+      "reason": "Infosys spends $80M+ annually on employee travel, with 30% of bookings made outside policy. Dice’s travel management will enforce policy-compliant bookings, automate forex/visa processes, and reduce off-policy spend by 40%.",
+      "impact": "Reduce off-policy travel spend by 40% and cut booking time from 30 minutes to 5 minutes",
+      "icon": "✈️"
+    },
+    {
+      "name": "Bill Payments",
+      "relevance": "MEDIUM",
+      "reason": "Infosys processes 50,000+ utility and subscription payments annually, with 20% requiring manual follow-ups. Dice’s BBPS integration and auto-pay will reduce payment delays by 90% and eliminate late fees by 100%.",
+      "impact": "Eliminate 100% of late payment penalties and reduce payment processing time by 90%",
+      "icon": "🔌"
+    },
+    {
+      "name": "Imprest Payments",
+      "relevance": "MEDIUM",
+      "reason": "Infosys issues 20,000+ petty cash advances annually, with 15% suffering from reconciliation delays. Dice’s UPI/QR petty cash and virtual cards will reduce reconciliation time from 14 days to 2 days and cut misuse by 30%.",
+      "impact": "Reduce petty cash reconciliation time by 86% and cut misuse by 30%",
+      "icon": "💰"
+    }
+  ],
+  "impactMetrics": [
+    {
+      "metric": "Procurement Cycle Time",
+      "before": "14 days",
+      "after": "3 days",
+      "improvement": "79% faster"
+    },
+    {
+      "metric": "Invoice Processing Time",
+      "before": "7 days",
+      "after": "1 day",
+      "improvement": "86% faster"
+    },
+    {
+      "metric": "Expense Report Processing Time",
+      "before": "10 days",
+      "after": "2 days",
+      "improvement": "80% faster"
+    },
+    {
+      "metric": "Policy Violations in Expenses",
+      "before": "40%",
+      "after": "5%",
+      "improvement": "87% reduction"
+    },
+    {
+      "metric": "Off-Policy Travel Spend",
+      "before": "30%",
+      "after": "10%",
+      "improvement": "67% reduction"
+    },
+    {
+      "metric": "Late Payment Penalties",
+      "before": "₹5 Cr annually",
+      "after": "₹0",
+      "improvement": "100% elimination"
+    }
+  ],
+  "implementationPlan": [
+    {
+      "phase": "Phase 1: Quick Wins (Expense Management & Imprest Payments)",
+      "weeks": "Weeks 1-8",
+      "description": "Deploy Dice’s Expense Management and Imprest Payments modules to Infosys’s 300,000+ employees. Focus on AI OCR receipts, GPS mileage tracking, and UPI/QR petty cash. Integrate with Darwinbox for HRMS sync.",
+      "modules": [
+        "Expense Management",
+        "Imprest Payments"
+      ]
+    },
+    {
+      "phase": "Phase 2: Core Automation (Procurement & Accounts Payable)",
+      "weeks": "Weeks 9-20",
+      "description": "Roll out Procurement (P2P) for IT services and hardware, and Accounts Payable for invoice automation. Implement PayableGPT for GL coding and 3-way matching. Integrate with SAP for ERP sync.",
+      "modules": [
+        "Procurement (P2P)",
+        "Accounts Payable"
+      ]
+    },
+    {
+      "phase": "Phase 3: Global Optimization (Travel & Bill Payments)",
+      "weeks": "Weeks 21-28",
+      "description": "Deploy Travel Management for policy-compliant bookings and Bill Payments for utility/subscription automation. Enable forex/visa processing and BBPS integrations. Train Infosys’s travel desk teams.",
+      "modules": [
+        "Travel Management",
+        "Bill Payments"
+      ]
+    },
+    {
+      "phase": "Phase 4: Advanced AI & Scaling (Scanner Room & PayableGPT)",
+      "weeks": "Weeks 29-36",
+      "description": "Implement Dice’s Scanner Room AI for document intake and PayableGPT for AI-powered AP automation. Scale across Infosys’s global offices and refine AI models for vendor-specific workflows.",
+      "modules": [
+        "Scanner Room AI",
+        "PayableGPT"
+      ]
+    }
+  ],
+  "roiEstimate": {
+    "annualSavings": "₹18-22 Cr+",
+    "paybackPeriod": "4-6 months",
+    "efficiencyGain": "60-70% reduction in manual work across spend categories"
+  }
+}

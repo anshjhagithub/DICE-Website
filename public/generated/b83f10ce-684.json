@@ -1,0 +1,127 @@
+{
+  "id": "b83f10ce-684",
+  "name": "aastha",
+  "company": "amazon",
+  "industry": "Technology",
+  "createdAt": "2026-03-12T13:59:22.284Z",
+  "headline": "How Dice Will Transform Amazon's Spend Management",
+  "summary": "Amazon can leverage Dice's AI-powered spend management solutions to streamline its complex procurement and expense processes. With high-volume transactions and a global workforce, Dice will help Amazon achieve real-time visibility, reduce fraud, and automate manual tasks, leading to significant cost savings and efficiency gains.",
+  "recommendedProducts": [
+    {
+      "name": "Expense Management",
+      "relevance": "HIGH",
+      "reason": "Amazon's vast workforce generates high-volume expense reports. Dice's AI OCR and multi-layer approvals will streamline expense processing and reduce fraud.",
+      "impact": "Reduce expense processing time from 3 days to 1 day and detect 90% of fraudulent claims",
+      "icon": "💳"
+    },
+    {
+      "name": "Procurement (P2P)",
+      "relevance": "HIGH",
+      "reason": "Amazon's global supply chain requires robust procurement management. Dice's vendor portals and 3/4-way matching will ensure compliance and reduce maverick spending.",
+      "impact": "Reduce maverick spending by 40% and improve supplier compliance by 50%",
+      "icon": "🛒"
+    },
+    {
+      "name": "Accounts Payable",
+      "relevance": "HIGH",
+      "reason": "Amazon processes thousands of invoices monthly. Dice's OCR invoice capture and Scanner Room AI will automate invoice processing and reduce errors.",
+      "impact": "Reduce invoice processing from 5 days to same-day and achieve 95% automation rate",
+      "icon": "📄"
+    },
+    {
+      "name": "Travel Management",
+      "relevance": "MEDIUM",
+      "reason": "Amazon's extensive travel needs require policy-compliant bookings. Dice's travel desk and corporate wallets will ensure compliance and reduce travel costs.",
+      "impact": "Reduce travel costs by 20% and ensure 100% policy compliance",
+      "icon": "✈️"
+    },
+    {
+      "name": "Bill Payments",
+      "relevance": "MEDIUM",
+      "reason": "Amazon's utility and subscription bills can be automated. Dice's BBPS auto-fetch/auto-pay will ensure timely payments and reduce manual effort.",
+      "impact": "Achieve 100% on-time payments and reduce manual effort by 70%",
+      "icon": "💡"
+    },
+    {
+      "name": "Imprest Payments",
+      "relevance": "MEDIUM",
+      "reason": "Amazon's petty cash and advance payments can be centralized. Dice's virtual cards and centralized wallets will improve control and visibility.",
+      "impact": "Reduce petty cash fraud by 50% and improve visibility by 80%",
+      "icon": "💰"
+    }
+  ],
+  "impactMetrics": [
+    {
+      "metric": "Expense Processing Time",
+      "before": "3 days",
+      "after": "1 day",
+      "improvement": "67% faster"
+    },
+    {
+      "metric": "Invoice Processing Time",
+      "before": "5 days",
+      "after": "Same day",
+      "improvement": "85% faster"
+    },
+    {
+      "metric": "Maverick Spending",
+      "before": "30%",
+      "after": "10%",
+      "improvement": "67% reduction"
+    },
+    {
+      "metric": "Travel Costs",
+      "before": "High",
+      "after": "20% reduction",
+      "improvement": "20% savings"
+    },
+    {
+      "metric": "Petty Cash Fraud",
+      "before": "High",
+      "after": "50% reduction",
+      "improvement": "50% reduction"
+    }
+  ],
+  "implementationPlan": [
+    {
+      "phase": "Phase 1: Quick Wins",
+      "weeks": "Weeks 1-4",
+      "description": "Focus on immediate process improvements and quick wins to build momentum and demonstrate value.",
+      "modules": [
+        "Expense Management",
+        "Bill Payments"
+      ]
+    },
+    {
+      "phase": "Phase 2: Core Implementation",
+      "weeks": "Weeks 5-12",
+      "description": "Implement core modules to streamline procurement and accounts payable processes.",
+      "modules": [
+        "Procurement (P2P)",
+        "Accounts Payable"
+      ]
+    },
+    {
+      "phase": "Phase 3: Advanced Features",
+      "weeks": "Weeks 13-20",
+      "description": "Roll out advanced features to further optimize travel and imprest payments.",
+      "modules": [
+        "Travel Management",
+        "Imprest Payments"
+      ]
+    },
+    {
+      "phase": "Phase 4: Continuous Improvement",
+      "weeks": "Weeks 21+",
+      "description": "Continuously monitor and optimize processes to ensure maximum efficiency and savings.",
+      "modules": [
+        "All Modules"
+      ]
+    }
+  ],
+  "roiEstimate": {
+    "annualSavings": "₹5 Cr+",
+    "paybackPeriod": "4-5 months",
+    "efficiencyGain": "70% reduction in manual work"
+  }
+}

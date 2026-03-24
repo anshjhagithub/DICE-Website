@@ -1,0 +1,132 @@
+{
+  "id": "cb2acd49-3d9",
+  "name": "Arihant Jain",
+  "company": "Haldirams",
+  "industry": "FMCG & Retail",
+  "createdAt": "2026-03-12T11:26:22.169Z",
+  "headline": "How Dice Will Transform Haldiram's Spend Management",
+  "summary": "Haldiram's, a leading FMCG and retail giant, can leverage Dice's spend management solutions to streamline vendor payments, automate expense tracking, and optimize procurement processes. With high-volume transactions and a vast vendor network, Dice's AI-powered tools can significantly reduce manual effort and improve financial visibility.",
+  "recommendedProducts": [
+    {
+      "name": "Accounts Payable",
+      "relevance": "HIGH",
+      "reason": "Haldiram's processes thousands of invoices monthly from suppliers, distributors, and vendors. Dice's OCR invoice capture and Scanner Room AI can automate invoice processing, reducing manual data entry errors and speeding up payments.",
+      "impact": "Reduce invoice processing from 5 days to same-day",
+      "icon": "📄"
+    },
+    {
+      "name": "Procurement (P2P)",
+      "relevance": "HIGH",
+      "reason": "With a wide network of suppliers for raw materials and packaging, Haldiram's can benefit from Dice's request-to-order system, vendor portals, and e-negotiation tools to streamline procurement and ensure competitive pricing.",
+      "impact": "Reduce procurement cycle time by 40% and negotiate better supplier terms",
+      "icon": "🛒"
+    },
+    {
+      "name": "Expense Management",
+      "relevance": "MEDIUM",
+      "reason": "Haldiram's field sales and distribution teams incur significant travel and expense costs. Dice's GPS mileage tracking, corporate cards, and AI OCR receipts can ensure accurate expense reporting and policy compliance.",
+      "impact": "Reduce expense report processing time by 60% and improve compliance",
+      "icon": "💳"
+    },
+    {
+      "name": "Bill Payments",
+      "relevance": "HIGH",
+      "reason": "Haldiram's has recurring utility and subscription payments for retail outlets and offices. Dice's BBPS auto-fetch and auto-pay can automate these payments, reducing late fees and manual effort.",
+      "impact": "Eliminate late payment fees and reduce manual bill payment effort by 80%",
+      "icon": "💡"
+    },
+    {
+      "name": "Imprest Payments",
+      "relevance": "MEDIUM",
+      "reason": "Haldiram's retail outlets and distribution centers require petty cash for small expenses. Dice's UPI/QR petty cash and virtual cards can provide centralized control and visibility over these expenses.",
+      "impact": "Reduce petty cash mismanagement by 50% and improve tracking",
+      "icon": "💰"
+    },
+    {
+      "name": "Travel Management",
+      "relevance": "MEDIUM",
+      "reason": "Haldiram's sales and distribution teams travel frequently. Dice's policy-compliant bookings and corporate wallets can ensure cost-effective travel arrangements and simplify expense management.",
+      "impact": "Reduce travel costs by 20% and streamline expense reporting",
+      "icon": "✈️"
+    }
+  ],
+  "impactMetrics": [
+    {
+      "metric": "Invoice Processing Time",
+      "before": "5-7 days",
+      "after": "Same day",
+      "improvement": "85% faster"
+    },
+    {
+      "metric": "Procurement Cycle Time",
+      "before": "15 days",
+      "after": "9 days",
+      "improvement": "40% faster"
+    },
+    {
+      "metric": "Expense Report Processing Time",
+      "before": "3 days",
+      "after": "1 day",
+      "improvement": "66% faster"
+    },
+    {
+      "metric": "Late Payment Fees",
+      "before": "₹5 Lakhs annually",
+      "after": "₹0",
+      "improvement": "100% reduction"
+    },
+    {
+      "metric": "Petty Cash Mismanagement",
+      "before": "₹2 Lakhs annually",
+      "after": "₹1 Lakh annually",
+      "improvement": "50% reduction"
+    },
+    {
+      "metric": "Travel Costs",
+      "before": "₹1.2 Cr annually",
+      "after": "₹96 Lakhs annually",
+      "improvement": "20% reduction"
+    }
+  ],
+  "implementationPlan": [
+    {
+      "phase": "Phase 1: Quick Wins",
+      "weeks": "Weeks 1-4",
+      "description": "Implement Accounts Payable and Bill Payments modules to automate invoice processing and bill payments. Integrate with existing ERP systems and train finance teams.",
+      "modules": [
+        "Accounts Payable",
+        "Bill Payments"
+      ]
+    },
+    {
+      "phase": "Phase 2: Procurement Optimization",
+      "weeks": "Weeks 5-12",
+      "description": "Roll out Procurement (P2P) module to streamline supplier onboarding, purchase orders, and vendor negotiations. Train procurement teams and integrate with existing systems.",
+      "modules": [
+        "Procurement (P2P)"
+      ]
+    },
+    {
+      "phase": "Phase 3: Expense and Travel Management",
+      "weeks": "Weeks 13-20",
+      "description": "Implement Expense Management and Travel Management modules to automate expense reporting and travel bookings. Train sales and distribution teams on policy compliance.",
+      "modules": [
+        "Expense Management",
+        "Travel Management"
+      ]
+    },
+    {
+      "phase": "Phase 4: Petty Cash Control",
+      "weeks": "Weeks 21-24",
+      "description": "Deploy Imprest Payments module to centralize petty cash management and provide virtual cards for small expenses. Train retail and distribution teams on usage.",
+      "modules": [
+        "Imprest Payments"
+      ]
+    }
+  ],
+  "roiEstimate": {
+    "annualSavings": "₹1.5 Cr+",
+    "paybackPeriod": "4-5 months",
+    "efficiencyGain": "70% reduction in manual work"
+  }
+}

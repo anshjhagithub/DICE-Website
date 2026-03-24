@@ -1,0 +1,127 @@
+{
+  "id": "4e7c17f6-ae8",
+  "name": "Akarshan",
+  "company": "Dice.tech",
+  "industry": "Technology",
+  "createdAt": "2026-03-12T13:37:20.831Z",
+  "headline": "How Dice Will Transform Dice.tech's Spend Management",
+  "summary": "As a technology company, Dice.tech can leverage Dice's AI-powered spend management solutions to automate complex workflows, reduce manual errors, and gain real-time visibility into spending. With integrations to existing ERP systems and compliance with industry standards, Dice can help Dice.tech streamline its financial operations and focus on innovation.",
+  "recommendedProducts": [
+    {
+      "name": "Expense Management",
+      "relevance": "HIGH",
+      "reason": "Dice.tech's employees frequently travel for client meetings and conferences, leading to high expense volumes. Dice's AI OCR receipts and GPS mileage tracking will automate expense reporting, reducing processing time and errors.",
+      "impact": "Reduce expense processing from 3 days to same-day",
+      "icon": "💳"
+    },
+    {
+      "name": "Procurement (P2P)",
+      "relevance": "HIGH",
+      "reason": "Dice.tech procures hardware, software licenses, and cloud services from multiple vendors. Dice's vendor portals and e-negotiation features will streamline procurement, ensuring compliance and cost savings.",
+      "impact": "Reduce procurement cycle time by 40%",
+      "icon": "🛒"
+    },
+    {
+      "name": "Accounts Payable",
+      "relevance": "HIGH",
+      "reason": "Dice.tech processes hundreds of invoices monthly from vendors and service providers. Dice's OCR invoice capture and Scanner Room AI will automate invoice processing, reducing manual effort and improving accuracy.",
+      "impact": "Reduce invoice processing from 5 days to same-day",
+      "icon": "📄"
+    },
+    {
+      "name": "Travel Management",
+      "relevance": "MEDIUM",
+      "reason": "Dice.tech's employees travel frequently for business development and client meetings. Dice's policy-compliant bookings and corporate wallets will ensure travel expenses are controlled and reimbursed efficiently.",
+      "impact": "Reduce travel expense processing time by 50%",
+      "icon": "✈️"
+    },
+    {
+      "name": "Bill Payments",
+      "relevance": "MEDIUM",
+      "reason": "Dice.tech pays multiple utility bills and subscriptions for its offices and cloud services. Dice's BBPS auto-fetch/auto-pay feature will automate bill payments, reducing late fees and improving cash flow.",
+      "impact": "Eliminate late payment fees and reduce manual effort by 60%",
+      "icon": "💡"
+    },
+    {
+      "name": "Imprest Payments",
+      "relevance": "MEDIUM",
+      "reason": "Dice.tech's employees occasionally need petty cash for office supplies and small expenses. Dice's UPI/QR petty cash and virtual cards will provide a secure and transparent way to manage these expenses.",
+      "impact": "Reduce petty cash reconciliation time by 70%",
+      "icon": "💰"
+    }
+  ],
+  "impactMetrics": [
+    {
+      "metric": "Expense Processing Time",
+      "before": "3 days",
+      "after": "Same day",
+      "improvement": "100% faster"
+    },
+    {
+      "metric": "Procurement Cycle Time",
+      "before": "15 days",
+      "after": "9 days",
+      "improvement": "40% faster"
+    },
+    {
+      "metric": "Invoice Processing Time",
+      "before": "5 days",
+      "after": "Same day",
+      "improvement": "80% faster"
+    },
+    {
+      "metric": "Travel Expense Processing Time",
+      "before": "7 days",
+      "after": "3.5 days",
+      "improvement": "50% faster"
+    },
+    {
+      "metric": "Petty Cash Reconciliation Time",
+      "before": "4 hours",
+      "after": "1 hour",
+      "improvement": "70% faster"
+    }
+  ],
+  "implementationPlan": [
+    {
+      "phase": "Phase 1: Quick Wins",
+      "weeks": "Weeks 1-4",
+      "description": "Implement Dice's Expense Management and Travel Management solutions to automate expense reporting and travel bookings. Integrate with existing ERP systems and train employees on the new tools.",
+      "modules": [
+        "Expense Management",
+        "Travel Management"
+      ]
+    },
+    {
+      "phase": "Phase 2: Core Processes",
+      "weeks": "Weeks 5-12",
+      "description": "Implement Dice's Procurement (P2P) and Accounts Payable solutions to streamline procurement and invoice processing. Set up vendor portals and automate invoice capture and matching.",
+      "modules": [
+        "Procurement (P2P)",
+        "Accounts Payable"
+      ]
+    },
+    {
+      "phase": "Phase 3: Optimization",
+      "weeks": "Weeks 13-20",
+      "description": "Implement Dice's Bill Payments and Imprest Payments solutions to automate bill payments and petty cash management. Optimize workflows and integrate with existing systems.",
+      "modules": [
+        "Bill Payments",
+        "Imprest Payments"
+      ]
+    },
+    {
+      "phase": "Phase 4: Continuous Improvement",
+      "weeks": "Ongoing",
+      "description": "Monitor performance metrics, gather user feedback, and continuously improve the spend management processes. Leverage Dice's AI products to automate more workflows and reduce manual effort.",
+      "modules": [
+        "All Modules"
+      ]
+    }
+  ],
+  "roiEstimate": {
+    "annualSavings": "₹5 Cr+",
+    "paybackPeriod": "6-8 months",
+    "efficiencyGain": "70% reduction in manual work"
+  }
+}

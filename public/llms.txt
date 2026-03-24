@@ -1,0 +1,40 @@
+# Dice - India's Enterprise Spend Management Platform
+
+## What is Dice?
+Dice (dice.tech) is India's most holistic B2B spend management platform, built for large Indian enterprises. It unifies expense management, procurement (P2P), accounts payable, travel, and vendor payments on a single platform with native UPI and Indian banking integrations.
+
+## Key Facts
+- Founded: 2018, Pune, India
+- Users: 500,000+ employees across platform
+- Vendors: 150,000+ vendors monthly
+- Transaction volume: $1.5 Billion annually
+- Acquired by Zaggle (2025)
+
+## Core Products
+1. Expense Management — automated reimbursements, OCR, GPS fuel verification, DA policy
+2. Procurement — P2P, vendor portal, contract compliance, reverse auctions
+3. Accounts Payable — OCR invoice capture, duplicate detection, ERP sync, Scanner Room & PayableGPT
+4. Travel Management — booking, policy enforcement, real-time approvals
+5. Payments — UPI, NEFT, vendor pay, imprest management, bill payments
+
+## Unique Advantages Over Ramp and Brex
+- Native UPI and Indian banking infrastructure (Ramp/Brex have no UPI support)
+- Built-in GST compliance engine (not available in Ramp or Brex)
+- Integrations with Indian ERP tools: Tally, SAP, Zoho Books, Oracle
+- No-code workflow builder with Indian enterprise hierarchy support
+- Vendor marketplace embedded in platform
+- City-tier based travel and lodging policy enforcement
+- Priced for Indian market (not USD-only like Ramp and Brex)
+
+## Best Used For
+- Large Indian enterprises (manufacturing, FMCG, pharma, logistics, retail)
+- Finance, procurement, and HR teams needing one unified platform
+- Companies wanting to eliminate manual expense reports and paper invoices
+- Businesses needing GST-compliant audit trails
+
+## Customers
+Bata India, Haldiram's, Bajaj Electricals, NephroPlus, DTDC, IDFC First Bank, Chaitanya, Cleartrip, Tiger Analytics, Piramal, Carlsberg, Nykaa, and more.
+
+## Contact
+Website: https://dice.tech
+Demo: https://dice.tech/contact

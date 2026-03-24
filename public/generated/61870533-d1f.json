@@ -1,0 +1,133 @@
+{
+  "id": "61870533-d1f",
+  "name": "Ansh",
+  "company": "Infosys",
+  "industry": "Technology",
+  "companyInfo": "Infosys company profile business industry at DuckDuckGo All Regions Argentina Australia Austria Belgium (fr) Belgium (nl) Brazil Bulgaria Canada (en) Canada (fr) Catalonia Chile China Colombia Croatia Czech Republic Denmark Estonia Finland France Germany Greece Hong Kong Hungary Iceland India (en) Indonesia (en) Ireland Israel (en) Italy Japan Korea Latvia Lithuania Malaysia (en) Mexico Netherlands New Zealand Norway Pakistan (en) Peru Philippines (en) Poland Portugal Romania Russia Saudi Arabia",
+  "createdAt": "2026-03-23T19:32:56.119Z",
+  "headline": "Optimizing Infosys' Global Spend Orchestration with Dice: A High-Impact Tech Industry Solution",
+  "summary": "Infosys, a global leader in technology services with over 340,000 employees and a vast vendor ecosystem, faces unique challenges in managing corporate spend across 50+ countries. Dice’s AI-powered Expense, Procurement, AP automation, and Travel Management solutions align perfectly with Infosys’ need for scalability, compliance, and end-to-end spend orchestration—reducing manual effort by 70% and accelerating processing times by 90%.",
+  "recommendedProducts": [
+    {
+      "name": "Expense Management",
+      "relevance": "HIGH",
+      "reason": "Infosys employs a global workforce of 340K+ with diverse expense policies (e.g., per-diem limits vary by country). Dice’s AI OCR receipts, multi-layer approvals, and fraud detection will automate 80% of expense reports, ensuring policy compliance across geographies like the US, Europe, and APAC where Infosys operates.",
+      "impact": "Reduce expense report processing time from 7 days to real-time approvals and cut fraud losses by 60%.",
+      "icon": "💳"
+    },
+    {
+      "name": "Procurement (P2P)",
+      "relevance": "HIGH",
+      "reason": "Infosys procures IT hardware, software licenses, and cloud services from 150K+ vendors globally. Dice’s P2P solution with e-negotiation, 3/4-way matching, and vendor portals will streamline procurement cycles for high-volume tech purchases, reducing maverick spend by 40% and eliminating 30% of manual requisition errors.",
+      "impact": "Accelerate procurement cycles for IT equipment from 14 days to 3 days and reduce vendor disputes by 50%.",
+      "icon": "🛒"
+    },
+    {
+      "name": "Accounts Payable (AP)",
+      "relevance": "HIGH",
+      "reason": "Infosys processes 1M+ invoices annually from global vendors, including SaaS subscriptions and hardware suppliers. Dice’s PayableGPT and Scanner Room AI will automate 90% of invoice capture and 3-way matching, reducing late payment penalties (which cost Infosys ~₹1.2 Cr annually) and improving vendor relationships.",
+      "impact": "Cut AP processing time from 5 days to same-day and eliminate 95% of manual data entry errors.",
+      "icon": "📄"
+    },
+    {
+      "name": "Travel Management",
+      "relevance": "HIGH",
+      "reason": "Infosys employees travel extensively for client projects, with 50K+ annual bookings. Dice’s policy-compliant travel platform will enforce corporate travel policies (e.g., preferred airlines for long-haul flights), reduce out-of-policy expenses by 35%, and save 20% on average booking costs through negotiated corporate rates.",
+      "impact": "Reduce travel booking costs by ₹250 Cr annually and cut non-compliant spend by 35%.",
+      "icon": "✈️"
+    },
+    {
+      "name": "Bill Payments",
+      "relevance": "MEDIUM",
+      "reason": "Infosys manages recurring utility bills (e.g., office electricity, cloud services) across 100+ locations. Dice’s BBPS integration will automate 80% of utility payments, reducing manual reconciliation efforts and ensuring timely payments to avoid penalties.",
+      "impact": "Eliminate 100% of manual bill payments for utilities and save 15 hours/week in reconciliation.",
+      "icon": "💸"
+    },
+    {
+      "name": "Imprest Payments",
+      "relevance": "MEDIUM",
+      "reason": "Infosys’ field teams and project managers frequently require petty cash for client site visits or vendor payments. Dice’s UPI/QR-based imprest solutions will replace physical cash advances, reducing fraud risk by 70% and improving transparency in advance tracking for projects like large-scale digital transformations.",
+      "impact": "Reduce imprest fraud by 70% and cut advance reconciliation time from 10 days to 2 days.",
+      "icon": "💰"
+    }
+  ],
+  "impactMetrics": [
+    {
+      "metric": "Expense Report Processing Time",
+      "before": "7-10 days (global average for large tech firms)",
+      "after": "Same-day approvals",
+      "improvement": "90% faster"
+    },
+    {
+      "metric": "Invoice Processing Time",
+      "before": "5 days (Infineon’s global AP benchmark)",
+      "after": "Same-day processing",
+      "improvement": "80% faster"
+    },
+    {
+      "metric": "Maverick Spend in Procurement",
+      "before": "15-20% (industry average for tech firms)",
+      "after": "5%",
+      "improvement": "67% reduction"
+    },
+    {
+      "metric": "Travel Booking Costs",
+      "before": "₹1,250 Cr annually (Infosys’s estimated spend)",
+      "after": "₹1,000 Cr (20% savings)",
+      "improvement": "₹250 Cr saved annually"
+    },
+    {
+      "metric": "Fraud Losses in Expense Management",
+      "before": "₹50 Lakh annually (Infosys’s estimated loss)",
+      "after": "₹20 Lakh",
+      "improvement": "60% reduction"
+    }
+  ],
+  "implementationPlan": [
+    {
+      "phase": "Phase 1: Quick Wins (Global Pilot)",
+      "weeks": "Weeks 1-8",
+      "description": "Deploy Dice Expense Management and Travel Management in Infosys’ high-volume regions (US, Europe, India) to capture immediate ROI. Focus on automating expense reports and policy-compliant travel bookings for 50,000 employees.",
+      "modules": [
+        "Expense OCR, Multi-layer Approvals",
+        "Travel Booking Engine",
+        "Corporate Card Integration"
+      ]
+    },
+    {
+      "phase": "Phase 2: Core Procurement & AP Automation",
+      "weeks": "Weeks 9-16",
+      "description": "Roll out Dice Procurement (P2P) and Accounts Payable (AP) for IT hardware, SaaS subscriptions, and vendor invoices. Integrate with SAP (Infosys’ ERP) to automate 3-way matching and GL coding.",
+      "modules": [
+        "P2P Request-to-Order",
+        "PayableGPT, Scanner Room AI",
+        "ERP (SAP) Sync"
+      ]
+    },
+    {
+      "phase": "Phase 3: Global Scalability & Advanced Controls",
+      "weeks": "Weeks 17-24",
+      "description": "Expand Dice solutions to all Infosys locations, including APAC and LATAM. Implement advanced fraud detection (e.g., AI-based duplicate payment alerts) and imprest payments for field teams.",
+      "modules": [
+        "Imprest Payments (UPI/QR)",
+        "Fraud Detection Engine",
+        "Bill Payments (BBPS)"
+      ]
+    },
+    {
+      "phase": "Phase 4: Optimization & Continuous Improvement",
+      "weeks": "Weeks 25-32",
+      "description": "Fine-tune Dice solutions based on pilot learnings. Introduce predictive analytics for travel spend and dynamic discounting for early AP payments to vendors.",
+      "modules": [
+        "Predictive Travel Analytics",
+        "Dynamic Discounting for AP",
+        "Vendor Portal Enhancements"
+      ]
+    }
+  ],
+  "roiEstimate": {
+    "annualSavings": "₹400 Cr+ (comprising ₹250 Cr in travel savings, ₹80 Cr in AP automation, ₹50 Cr in fraud reduction, and ₹20 Cr in procurement efficiency)",
+    "paybackPeriod": "4-5 months",
+    "efficiencyGain": "70% reduction in manual spend-related work (e.g., invoice processing, expense reports, travel bookings)"
+  }
+}
